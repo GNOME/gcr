@@ -2,994 +2,804 @@
 # This file is distributed under the same license as the gnome-keyring package.
 # Copyright (C) 2004 Mətin Əmirov.
 # Mətin Əmirov <metin@karegen.com>, 2003, 2004.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-keyring.HEAD.az\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2011-10-06 11:51+0200\n"
-"PO-Revision-Date: 2004-02-13 13:19+0200\n"
-"Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
-"Language-Team: Azerbaijani Turkish <translation-team-az@lists.sourceforge."
-"net>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gcr/issues/\n"
+"POT-Creation-Date: 2026-09-01 14:04+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../egg/egg-oid.c:41
+#: egg/egg-oid.c:40
 msgid "Domain Component"
-msgstr ""
+msgstr "Domen komponenti"
 
-#: ../egg/egg-oid.c:43 ../gcr/gcr-gnupg-renderer.c:411
-#: ../gcr/gcr-gnupg-renderer.c:580
+#: egg/egg-oid.c:42
 msgid "User ID"
-msgstr ""
+msgstr "İstifadəçi ID-si"
 
-#: ../egg/egg-oid.c:46
+#: egg/egg-oid.c:45
 msgid "Email Address"
-msgstr ""
+msgstr "E-poçt ünvanı"
 
-#: ../egg/egg-oid.c:54
+#: egg/egg-oid.c:53
 msgid "Date of Birth"
-msgstr ""
+msgstr "Doğum tarixi"
 
-#: ../egg/egg-oid.c:56
+#: egg/egg-oid.c:55
 msgid "Place of Birth"
-msgstr ""
+msgstr "Doğum yeri"
 
-#: ../egg/egg-oid.c:58
+#: egg/egg-oid.c:57
 msgid "Gender"
-msgstr ""
+msgstr "Cins"
 
-#: ../egg/egg-oid.c:60
+#: egg/egg-oid.c:59
 msgid "Country of Citizenship"
-msgstr ""
+msgstr "Vətəndaşlıq"
 
-#: ../egg/egg-oid.c:62
+#: egg/egg-oid.c:61
 msgid "Country of Residence"
-msgstr ""
+msgstr "Yaşayış ölkəsi"
 
-#: ../egg/egg-oid.c:65
+#: egg/egg-oid.c:64
 msgid "Common Name"
-msgstr ""
+msgstr "Ümumi ad"
 
-#: ../egg/egg-oid.c:67
+#: egg/egg-oid.c:66
 msgid "Surname"
-msgstr ""
+msgstr "Soyad"
 
-#: ../egg/egg-oid.c:69 ../gcr/gcr-certificate-renderer.c:652
+#: egg/egg-oid.c:68 gcr/gcr-certificate.c:1387
 msgid "Serial Number"
-msgstr ""
+msgstr "Seriya nömrəsi"
 
-#: ../egg/egg-oid.c:71
+#: egg/egg-oid.c:70
 msgid "Country"
-msgstr ""
+msgstr "Ölkə"
 
-#: ../egg/egg-oid.c:73
+#: egg/egg-oid.c:72
 msgid "Locality"
-msgstr ""
+msgstr "Yaşayış məntəqəsi"
 
-#: ../egg/egg-oid.c:75
+#: egg/egg-oid.c:74
 msgid "State"
-msgstr ""
+msgstr "Ştat"
 
-#: ../egg/egg-oid.c:77
+#: egg/egg-oid.c:76
 msgid "Street"
-msgstr ""
+msgstr "Küçə"
 
-#: ../egg/egg-oid.c:79
+#: egg/egg-oid.c:78
 msgid "Organization"
-msgstr ""
+msgstr "Təşkilat"
 
-#: ../egg/egg-oid.c:81
+#: egg/egg-oid.c:80
 msgid "Organizational Unit"
-msgstr ""
+msgstr "Təşkilati bölmə"
 
-#: ../egg/egg-oid.c:83
+#: egg/egg-oid.c:82
 msgid "Title"
-msgstr ""
+msgstr "Başlıq"
 
-#: ../egg/egg-oid.c:85
+#: egg/egg-oid.c:84
 msgid "Telephone Number"
-msgstr ""
+msgstr "Telefon nömrəsi"
 
-#: ../egg/egg-oid.c:87
+#: egg/egg-oid.c:86
 msgid "Given Name"
-msgstr ""
+msgstr "Ad"
 
-#: ../egg/egg-oid.c:89
+#: egg/egg-oid.c:88
 msgid "Initials"
-msgstr ""
+msgstr "İnisiallar"
 
-#: ../egg/egg-oid.c:91
+#: egg/egg-oid.c:90
 msgid "Generation Qualifier"
-msgstr ""
+msgstr "Nəsil təyinedicisi"
 
-#: ../egg/egg-oid.c:93
+#: egg/egg-oid.c:92
 msgid "DN Qualifier"
-msgstr ""
+msgstr "DN təyinedicisi"
 
-#: ../egg/egg-oid.c:95
+#: egg/egg-oid.c:94
 msgid "Pseudonym"
-msgstr ""
+msgstr "Təxəllüs"
 
-#: ../egg/egg-oid.c:98 ../gcr/gcr-gnupg-renderer.c:202
-#: ../gcr/gcr-key-renderer.c:308
+#. Translators: Russian: Main state registration number
+#: egg/egg-oid.c:98
+msgid "OGRN"
+msgstr "OGRN"
+
+#. Translators: Russian: Individual insurance account number
+#: egg/egg-oid.c:101
+msgid "SNILS"
+msgstr "SNILS"
+
+#. Translators: Russian: Main state registration number for individual enterpreneurs
+#: egg/egg-oid.c:104
+msgid "OGRNIP"
+msgstr "OGRNIP"
+
+#. Translators: Russian: Individual taxpayer number
+#: egg/egg-oid.c:107
+msgid "INN"
+msgstr "INN"
+
+#: egg/egg-oid.c:110
 msgid "RSA"
-msgstr ""
+msgstr "RSA"
 
-#: ../egg/egg-oid.c:99
+#: egg/egg-oid.c:111
 msgid "MD2 with RSA"
-msgstr ""
+msgstr "RSA ilə MD2"
 
-#: ../egg/egg-oid.c:100
+#: egg/egg-oid.c:112
 msgid "MD5 with RSA"
-msgstr ""
+msgstr "RSA ilə MD5"
 
-#: ../egg/egg-oid.c:101
+#: egg/egg-oid.c:113
 msgid "SHA1 with RSA"
-msgstr ""
+msgstr "RSA ilə SHA1"
 
-#: ../egg/egg-oid.c:103 ../gcr/gcr-gnupg-renderer.c:206
-#: ../gcr/gcr-key-renderer.c:310
+#: egg/egg-oid.c:114
+msgid "RSA with OAEP padding"
+msgstr "OAEP doldurması ilə RSA"
+
+#: egg/egg-oid.c:115
+msgid "RSA with MGF1"
+msgstr "MGF1 ilə RSA"
+
+#: egg/egg-oid.c:116
+msgid "RSA signature with RSA-PSS"
+msgstr "RSA-PSS ilə RSA imzası"
+
+#: egg/egg-oid.c:117
+msgid "SHA256 with RSA encryption"
+msgstr "RSA şifrələməsi ilə SHA256"
+
+#: egg/egg-oid.c:118
+msgid "SHA384 with RSA encryption"
+msgstr "RSA şifrələməsi ilə SHA384"
+
+#: egg/egg-oid.c:119
+msgid "SHA512 with RSA encryption"
+msgstr "RSA şifrələməsi ilə SHA512"
+
+#: egg/egg-oid.c:120
+msgid "SHA224 with RSA encryption"
+msgstr "RSA şifrələməsi ilə SHA224"
+
+#: egg/egg-oid.c:122
 msgid "DSA"
-msgstr ""
+msgstr "DSA"
 
-#: ../egg/egg-oid.c:104
+#: egg/egg-oid.c:123
 msgid "SHA1 with DSA"
-msgstr ""
+msgstr "DSA ilə SHA1"
+
+#: egg/egg-oid.c:125
+msgid "Elliptic Curve"
+msgstr "Elliptik əyri"
+
+#: egg/egg-oid.c:126
+msgid "SHA1 with ECDSA"
+msgstr "ECDSA ilə SHA1"
+
+#: egg/egg-oid.c:127
+msgid "SHA224 with ECDSA"
+msgstr "ECDSA ilə SHA224"
+
+#: egg/egg-oid.c:128
+msgid "SHA256 with ECDSA"
+msgstr "ECDSA ilə SHA256"
+
+#: egg/egg-oid.c:129
+msgid "SHA384 with ECDSA"
+msgstr "ECDSA ilə SHA384"
+
+#: egg/egg-oid.c:130
+msgid "SHA512 with ECDSA"
+msgstr "ECDSA ilə SHA512"
+
+#: egg/egg-oid.c:132
+msgid "GOST R 34.11-94 with GOST R 34.10-2001"
+msgstr "GOST R 34.10-2001 ilə GOST R 34.11-94"
+
+#: egg/egg-oid.c:133
+msgid "GOST R 34.10-2001"
+msgstr "GOST R 34.10-2001"
+
+#: egg/egg-oid.c:134
+msgid "GOST R 34.10-2012 256-bit curve"
+msgstr "GOST R 34.10-2012, 256 bitlik əyri"
+
+#: egg/egg-oid.c:135
+msgid "GOST R 34.10-2012 512-bit curve"
+msgstr "GOST R 34.10-2012, 512 bitlik əyri"
+
+#: egg/egg-oid.c:136
+msgid "GOST R 34.11-2012/256 with GOST R 34.10-2012 256-bit curve"
+msgstr "GOST R 34.10-2012, 256 bitlik əyri ilə GOST R 34.11-2012/256"
+
+#: egg/egg-oid.c:137
+msgid "GOST R 34.11-2012/512 with GOST R 34.10-2012 512-bit curve"
+msgstr "GOST R 34.10-2012, 512 bitlik əyri ilə GOST R 34.11-2012/512"
 
 #. Extended Key Usages
-#: ../egg/egg-oid.c:107
+#: egg/egg-oid.c:140
 msgid "Server Authentication"
-msgstr ""
+msgstr "Server kimlik doğrulaması"
 
-#: ../egg/egg-oid.c:108
+#: egg/egg-oid.c:141
 msgid "Client Authentication"
-msgstr ""
+msgstr "Müştəri kimlik doğrulaması"
 
-#: ../egg/egg-oid.c:109
+#: egg/egg-oid.c:142
 msgid "Code Signing"
-msgstr ""
+msgstr "Kod imzalama"
 
-#: ../egg/egg-oid.c:110
+#: egg/egg-oid.c:143
 msgid "Email Protection"
-msgstr ""
+msgstr "E-poçtun qorunması"
 
-#: ../egg/egg-oid.c:111
+#: egg/egg-oid.c:144
 msgid "Time Stamping"
-msgstr ""
+msgstr "Vaxt möhürü"
 
-#: ../gck/gck-module.c:353
+#. Extended certificate attributes
+#: egg/egg-oid.c:147
+msgid "Certificate Authority Information Access"
+msgstr "Sertifikat mərkəzinin məlumatına giriş"
+
+#: egg/egg-oid.c:148
+msgid "Subject directory attributes certificate extension"
+msgstr "Sertifikatın subyekt kataloqu atributları genişləndirməsi"
+
+#: egg/egg-oid.c:149
+msgid "Subject key identifier"
+msgstr "Subyektin açar identifikatoru"
+
+#: egg/egg-oid.c:150
+msgid "Key usage"
+msgstr "Açarın istifadəsi"
+
+#: egg/egg-oid.c:151
+msgid "Private key usage period"
+msgstr "Gizli açarın istifadə müddəti"
+
+#: egg/egg-oid.c:152
+msgid "Subject alternative name"
+msgstr "Subyektin alternativ adı"
+
+#: egg/egg-oid.c:153
+msgid "Issuer alternative name"
+msgstr "Verənin alternativ adı"
+
+#: egg/egg-oid.c:154
+msgid "Basic constraints"
+msgstr "Əsas məhdudiyyətlər"
+
+#: egg/egg-oid.c:155
+msgid "CRL number"
+msgstr "CRL nömrəsi"
+
+#: egg/egg-oid.c:156
+msgid "Reason code"
+msgstr "Səbəb kodu"
+
+#: egg/egg-oid.c:157
+msgid "Hold instruction code"
+msgstr "Saxlama göstərişinin kodu"
+
+#: egg/egg-oid.c:158
+msgid "Invalidity date"
+msgstr "Etibarsızlıq tarixi"
+
+#: egg/egg-oid.c:159
+msgid "Certificate Revocation List indicator"
+msgstr "Sertifikat ləğvi siyahısının göstəricisi"
+
+#: egg/egg-oid.c:160
+msgid "Issuing distribution point"
+msgstr "Verən paylama nöqtəsi"
+
+#: egg/egg-oid.c:161
+msgid "Certificate issuer"
+msgstr "Sertifikatı verən"
+
+#: egg/egg-oid.c:162
+msgid "Name constraints"
+msgstr "Ad məhdudiyyətləri"
+
+#: egg/egg-oid.c:163
+msgid "Certificate Revocation List distribution points"
+msgstr "Sertifikat ləğvi siyahısının paylama nöqtələri"
+
+#: egg/egg-oid.c:164
+msgid "Certificate policies"
+msgstr "Sertifikat siyasətləri"
+
+#: egg/egg-oid.c:165
+msgid "Policy mappings"
+msgstr "Siyasət uyğunlaşdırmaları"
+
+#: egg/egg-oid.c:166
+msgid "Policy constraints"
+msgstr "Siyasət məhdudiyyətləri"
+
+#: egg/egg-oid.c:167
+msgid "Authority key identifier"
+msgstr "Mərkəzin açar identifikatoru"
+
+#: egg/egg-oid.c:168 gcr/gcr-certificate.c:1015
+msgid "Extended Key Usage"
+msgstr "Açarın genişləndirilmiş istifadəsi"
+
+#. Certificate Policies
+#: egg/egg-oid.c:171
+msgid "Extended Validation"
+msgstr "Genişləndirilmiş yoxlama"
+
+#: egg/egg-oid.c:172
+msgid "Certification Practices Statement"
+msgstr "Sertifikatlaşdırma təcrübələri bəyanatı"
+
+#. Authority Information Access (AIA) methods
+#: egg/egg-oid.c:175
+msgid "Online Certificate Status Protocol (OCSP)"
+msgstr "Onlayn sertifikat vəziyyəti protokolu (OCSP)"
+
+#: egg/egg-oid.c:176
+msgid "Certification Authority Issuer"
+msgstr "Sertifikat mərkəzini verən"
+
+#: gck/gck-module.c:271
 #, c-format
 msgid "Error loading PKCS#11 module: %s"
-msgstr ""
+msgstr "PKCS#11 modulu yüklənərkən xəta: %s"
 
-#: ../gck/gck-module.c:360
+#: gck/gck-module.c:286
 #, c-format
-msgid "Invalid PKCS#11 module: %s"
-msgstr ""
+msgid "Couldn’t initialize PKCS#11 module: %s"
+msgstr "PKCS#11 modulunu hazırlamaq mümkün olmadı: %s"
 
-#: ../gck/gck-module.c:369
+#: gck/gck-modules.c:60
 #, c-format
-msgid "Couldn't setup PKCS#11 module: %s"
-msgstr ""
+msgid "Couldn’t initialize registered PKCS#11 modules: %s"
+msgstr "Qeydə alınmış PKCS#11 modullarını hazırlamaq mümkün olmadı: %s"
 
-#: ../gck/gck-module.c:385
+#: gck/gck-uri.c:167
 #, c-format
-msgid "Couldn't initialize PKCS#11 module: %s"
-msgstr ""
+msgid "The URI has invalid encoding."
+msgstr "URI-nin kodlaşdırması etibarsızdır."
 
-#: ../gck/gck-modules.c:67
-#, c-format
-msgid "Couldn't initialize registered PKCS#11 modules: %s"
-msgstr ""
+#: gck/gck-uri.c:171
+msgid "The URI does not have the “pkcs11” scheme."
+msgstr "URI-də “pkcs11” sxemi yoxdur."
 
-#: ../gcr/gcr-callback-output-stream.c:64
-#: ../gcr/gcr-callback-output-stream.c:81
+#: gck/gck-uri.c:175
+msgid "The URI has bad syntax."
+msgstr "URI-nin sintaksisi yanlışdır."
+
+#: gck/gck-uri.c:179
+msgid "The URI has a bad version number."
+msgstr "URI-nin versiya nömrəsi yanlışdır."
+
+#: gcr/gcr-callback-output-stream.c:56 gcr/gcr-callback-output-stream.c:73
 #, c-format
 msgid "The stream was closed"
-msgstr ""
+msgstr "Axın bağlandı"
 
-#. later
-#. later
-#: ../gcr/gcr-certificate.c:378 ../gcr/gcr-gnupg-key.c:521
-msgctxt "column"
-msgid "Name"
-msgstr ""
-
-#: ../gcr/gcr-certificate.c:380
-msgctxt "column"
-msgid "Issued By"
-msgstr ""
-
-#. later
-#: ../gcr/gcr-certificate.c:382
-msgctxt "column"
-msgid "Expires"
-msgstr ""
-
-#: ../gcr/gcr-certificate.c:1067 ../gcr/gcr-certificate-exporter.c:463
-#: ../gcr/gcr-certificate-renderer.c:101 ../gcr/gcr-parser.c:316
-msgid "Certificate"
-msgstr ""
-
-#: ../gcr/gcr-certificate-exporter.c:225
-msgid ""
-"<b>A file already exists with this name.</b>\n"
-"\n"
-"Do you want to replace it with a new file?"
-msgstr ""
-
-#: ../gcr/gcr-certificate-exporter.c:228
-msgid "_Replace"
-msgstr ""
-
-#: ../gcr/gcr-certificate-exporter.c:258
-#, c-format
-msgid "The operation was cancelled."
-msgstr ""
-
-#: ../gcr/gcr-certificate-exporter.c:302
-msgid "Export certificate"
-msgstr ""
-
-#: ../gcr/gcr-certificate-exporter.c:314
-msgid "Certificate files"
-msgstr ""
-
-#: ../gcr/gcr-certificate-exporter.c:325
-msgid "PEM files"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:141
-msgid "Other Name"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:150
-msgid "XMPP Addr"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:154
-msgid "DNS SRV"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:166 ../gcr/gcr-gnupg-renderer.c:424
-#: ../gcr/gcr-gnupg-renderer.c:706
-msgid "Email"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:174
-msgid "DNS"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:182
-msgid "X400 Address"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:189
-msgid "Directory Name"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:197
-msgid "EDI Party Name"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:204
-msgid "URI"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:212
-msgid "IP Address"
-msgstr ""
-
-#: ../gcr/gcr-certificate-extensions.c:220
-msgid "Registered ID"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:116
-msgid "Basic Constraints"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:118
-msgid "Certificate Authority"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:119 ../gcr/gcr-certificate-renderer.c:314
-msgid "Yes"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:119 ../gcr/gcr-certificate-renderer.c:314
-msgid "No"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:122
-msgid "Max Path Length"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:123
-msgid "Unlimited"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:142
-msgid "Extended Key Usage"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:153
-msgid "Allowed Purposes"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:173
-msgid "Subject Key Identifier"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:174
-msgid "Key Identifier"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:185
+#: gcr/gcr-certificate-extension-key-usage.c:64
 msgid "Digital signature"
-msgstr ""
+msgstr "Rəqəmsal imza"
 
-#: ../gcr/gcr-certificate-renderer.c:186
+#: gcr/gcr-certificate-extension-key-usage.c:65
+msgid "Non repudiation"
+msgstr "İnkar edilməzlik"
+
+#: gcr/gcr-certificate-extension-key-usage.c:66
 msgid "Key encipherment"
-msgstr ""
+msgstr "Açarın şifrələnməsi"
 
-#: ../gcr/gcr-certificate-renderer.c:187
+#: gcr/gcr-certificate-extension-key-usage.c:67
 msgid "Data encipherment"
-msgstr ""
+msgstr "Verilənlərin şifrələnməsi"
 
-#: ../gcr/gcr-certificate-renderer.c:188
+#: gcr/gcr-certificate-extension-key-usage.c:68
 msgid "Key agreement"
-msgstr ""
+msgstr "Açar razılaşması"
 
-#: ../gcr/gcr-certificate-renderer.c:189
+#: gcr/gcr-certificate-extension-key-usage.c:69
 msgid "Certificate signature"
-msgstr ""
+msgstr "Sertifikat imzası"
 
-#: ../gcr/gcr-certificate-renderer.c:190
+#: gcr/gcr-certificate-extension-key-usage.c:70
 msgid "Revocation list signature"
-msgstr ""
+msgstr "Ləğv siyahısı imzası"
 
-#: ../gcr/gcr-certificate-renderer.c:215
+#: gcr/gcr-certificate-extension-key-usage.c:71
+msgid "Encipher only"
+msgstr "Yalnız şifrələmə"
+
+#: gcr/gcr-certificate-extension-key-usage.c:72
+msgid "Decipher only"
+msgstr "Yalnız şifrəaçma"
+
+#: gcr/gcr-certificate-extensions-common.c:136
+msgid "Other Name"
+msgstr "Digər ad"
+
+#: gcr/gcr-certificate-extensions-common.c:152
+msgid "XMPP Addr"
+msgstr "XMPP ünvanı"
+
+#: gcr/gcr-certificate-extensions-common.c:156
+msgid "DNS SRV"
+msgstr "DNS SRV"
+
+#: gcr/gcr-certificate-extensions-common.c:173
+msgid "Email"
+msgstr "E-poçt"
+
+#: gcr/gcr-certificate-extensions-common.c:185
+msgid "DNS"
+msgstr "DNS"
+
+#: gcr/gcr-certificate-extensions-common.c:197
+msgid "X400 Address"
+msgstr "X400 ünvanı"
+
+#: gcr/gcr-certificate-extensions-common.c:208
+msgid "Directory Name"
+msgstr "Kataloq adı"
+
+#: gcr/gcr-certificate-extensions-common.c:220
+msgid "EDI Party Name"
+msgstr "EDI tərəfinin adı"
+
+#: gcr/gcr-certificate-extensions-common.c:231
+msgid "URI"
+msgstr "URI"
+
+#: gcr/gcr-certificate-extensions-common.c:243
+msgid "IP Address"
+msgstr "IP ünvanı"
+
+#: gcr/gcr-certificate-extensions-common.c:255
+msgid "Registered ID"
+msgstr "Qeydiyyatlı ID"
+
+#: gcr/gcr-certificate.c:956
+msgid "Key Algorithm"
+msgstr "Açarın alqoritmi"
+
+#: gcr/gcr-certificate.c:962
+msgid "Key Parameters"
+msgstr "Açarın parametrləri"
+
+#: gcr/gcr-certificate.c:969
+msgid "Key Size"
+msgstr "Açarın ölçüsü"
+
+#: gcr/gcr-certificate.c:979
+msgid "Key SHA1 Fingerprint"
+msgstr "Açarın SHA1 barmaq izi"
+
+#: gcr/gcr-certificate.c:983 gcr/gcr-parser.c:334
+msgid "Public Key"
+msgstr "Açıq açar"
+
+#: gcr/gcr-certificate.c:994
+msgid "Basic Constraints"
+msgstr "Əsas məhdudiyyətlər"
+
+#: gcr/gcr-certificate.c:996
+msgid "Certificate Authority"
+msgstr "Sertifikat mərkəzi"
+
+#: gcr/gcr-certificate.c:996 gcr/gcr-certificate.c:1258
+msgid "Yes"
+msgstr "Bəli"
+
+#: gcr/gcr-certificate.c:996 gcr/gcr-certificate.c:1258
+msgid "No"
+msgstr "Xeyr"
+
+#: gcr/gcr-certificate.c:1000
+msgid "Unlimited"
+msgstr "Hüdudsuz"
+
+#: gcr/gcr-certificate.c:1004
+msgid "Max Path Length"
+msgstr "Yolun maksimum uzunluğu"
+
+#: gcr/gcr-certificate.c:1018
+msgid "Allowed Purposes"
+msgstr "İcazə verilən məqsədlər"
+
+#: gcr/gcr-certificate.c:1032
+msgid "Subject Key Identifier"
+msgstr "Subyektin açar identifikatoru"
+
+#: gcr/gcr-certificate.c:1036 gcr/gcr-certificate.c:1054
+msgid "Key Identifier"
+msgstr "Açar identifikatoru"
+
+#: gcr/gcr-certificate.c:1065
 msgid "Key Usage"
-msgstr ""
+msgstr "Açarın istifadəsi"
 
-#: ../gcr/gcr-certificate-renderer.c:216
+#: gcr/gcr-certificate.c:1067
 msgid "Usages"
-msgstr ""
+msgstr "İstifadələr"
 
-#: ../gcr/gcr-certificate-renderer.c:236
+#: gcr/gcr-certificate.c:1078
 msgid "Subject Alternative Names"
-msgstr ""
+msgstr "Subyektin alternativ adları"
 
-#: ../gcr/gcr-certificate-renderer.c:261
+#: gcr/gcr-certificate.c:1107
+msgid "Certificate Policies"
+msgstr "Sertifikat siyasətləri"
+
+#: gcr/gcr-certificate.c:1116
+msgid "Policy"
+msgstr "Siyasət"
+
+#: gcr/gcr-certificate.c:1140
+msgid "Location"
+msgstr "Yer"
+
+#: gcr/gcr-certificate.c:1143
+msgid "Access Method"
+msgstr "Giriş üsulu"
+
+#: gcr/gcr-certificate.c:1158
+msgid "CRL Distribution Points"
+msgstr "CRL paylama nöqtələri"
+
+#: gcr/gcr-certificate.c:1174
+msgid "Distribution Point"
+msgstr "Paylama nöqtəsi"
+
+#: gcr/gcr-certificate.c:1181
+msgid "Distribution Point CN"
+msgstr "Paylama nöqtəsi CN"
+
+#: gcr/gcr-certificate.c:1184
+msgid "Distribution Point OU"
+msgstr "Paylama nöqtəsi OU"
+
+#: gcr/gcr-certificate.c:1187
+msgid "Distribution Point U"
+msgstr "Paylama nöqtəsi U"
+
+#: gcr/gcr-certificate.c:1204
 msgid "Extension"
-msgstr ""
+msgstr "Genişləndirmə"
 
-#: ../gcr/gcr-certificate-renderer.c:265
+#: gcr/gcr-certificate.c:1208
 msgid "Identifier"
-msgstr ""
+msgstr "İdentifikator"
 
-#: ../gcr/gcr-certificate-renderer.c:266 ../gcr/gcr-gnupg-renderer.c:415
-#: ../gcr/gcr-gnupg-renderer.c:432
+#: gcr/gcr-certificate.c:1209
 msgid "Value"
-msgstr ""
+msgstr "Dəyər"
 
-#: ../gcr/gcr-certificate-renderer.c:313
+#: gcr/gcr-certificate.c:1258
 msgid "Critical"
-msgstr ""
+msgstr "Kritik"
 
-#: ../gcr/gcr-certificate-renderer.c:386
-msgid "Couldn't export the certificate."
-msgstr ""
+#: gcr/gcr-certificate.c:1334 gcr/gcr-certificate.c:1615 gcr/gcr-parser.c:331
+msgid "Certificate"
+msgstr "Sertifikat"
 
-#: ../gcr/gcr-certificate-renderer.c:613
+#: gcr/gcr-certificate.c:1341 gcr/gcr-certificate.c:1346
+msgid "Unknown"
+msgstr "Naməlum"
+
+#: gcr/gcr-certificate.c:1342
 msgid "Identity"
-msgstr ""
+msgstr "Kimlik"
 
-#: ../gcr/gcr-certificate-renderer.c:617
+#: gcr/gcr-certificate.c:1347
 msgid "Verified by"
-msgstr ""
+msgstr "Təsdiqləyən"
 
-#: ../gcr/gcr-certificate-renderer.c:624 ../gcr/gcr-gnupg-renderer.c:720
+#: gcr/gcr-certificate.c:1353
 msgid "Expires"
-msgstr ""
+msgstr "Bitmə vaxtı"
 
 #. The subject
-#: ../gcr/gcr-certificate-renderer.c:634
+#: gcr/gcr-certificate.c:1361
 msgid "Subject Name"
-msgstr ""
+msgstr "Subyektin adı"
 
 #. The Issuer
-#: ../gcr/gcr-certificate-renderer.c:638
+#: gcr/gcr-certificate.c:1367
 msgid "Issuer Name"
-msgstr ""
+msgstr "Verənin adı"
 
 #. The Issued Parameters
-#: ../gcr/gcr-certificate-renderer.c:642
+#: gcr/gcr-certificate.c:1373
 msgid "Issued Certificate"
-msgstr ""
+msgstr "Verilmiş sertifikat"
 
-#: ../gcr/gcr-certificate-renderer.c:647
+#: gcr/gcr-certificate.c:1380
 msgid "Version"
-msgstr ""
+msgstr "Versiya"
 
-#: ../gcr/gcr-certificate-renderer.c:658
+#: gcr/gcr-certificate.c:1394
 msgid "Not Valid Before"
-msgstr ""
+msgstr "Etibarlılığın başlanğıcı"
 
-#: ../gcr/gcr-certificate-renderer.c:663
+#: gcr/gcr-certificate.c:1403
 msgid "Not Valid After"
-msgstr ""
+msgstr "Etibarlılığın sonu"
 
-#. Fingerprints
-#: ../gcr/gcr-certificate-renderer.c:668
+#: gcr/gcr-certificate.c:1412
 msgid "Certificate Fingerprints"
-msgstr ""
-
-#. Signature
-#: ../gcr/gcr-certificate-renderer.c:674 ../gcr/gcr-certificate-renderer.c:686
-#: ../gcr/gcr-gnupg-renderer.c:561
-msgid "Signature"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:678
-msgid "Signature Algorithm"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:682
-msgid "Signature Parameters"
-msgstr ""
+msgstr "Sertifikatın barmaq izləri"
 
 #. Public Key Info
-#: ../gcr/gcr-certificate-renderer.c:690
+#: gcr/gcr-certificate.c:1422
 msgid "Public Key Info"
-msgstr ""
+msgstr "Açıq açar məlumatı"
 
-#: ../gcr/gcr-certificate-renderer.c:695
-msgid "Key Algorithm"
-msgstr ""
+#. Signature
+#: gcr/gcr-certificate.c:1441 gcr/gcr-certificate.c:1452
+msgid "Signature"
+msgstr "İmza"
 
-#: ../gcr/gcr-certificate-renderer.c:700
-msgid "Key Parameters"
-msgstr ""
+#: gcr/gcr-certificate.c:1444
+msgid "Signature Algorithm"
+msgstr "İmza alqoritmi"
 
-#: ../gcr/gcr-certificate-renderer.c:705 ../gcr/gcr-gnupg-renderer.c:354
-msgid "Key Size"
-msgstr ""
+#: gcr/gcr-certificate.c:1448
+msgid "Signature Parameters"
+msgstr "İmza parametrləri"
 
-#: ../gcr/gcr-certificate-renderer.c:712
-msgid "Key SHA1 Fingerprint"
-msgstr ""
-
-#: ../gcr/gcr-certificate-renderer.c:718 ../gcr/gcr-gnupg-renderer.c:739
-#: ../gcr/gcr-key-renderer.c:292 ../gcr/gcr-parser.c:319
-msgid "Public Key"
-msgstr ""
-
-#: ../gcr/gcr-display-view.c:319
-msgid "_Details"
-msgstr ""
-
-#: ../gcr/gcr-failure-renderer.c:161
+#: gcr/gcr-certificate-request.c:397
 #, c-format
-msgid "Could not display '%s'"
-msgstr ""
+msgid "Unsupported key type for certificate request"
+msgstr "Sertifikat sorğusu üçün dəstəklənməyən açar növü"
 
-#: ../gcr/gcr-failure-renderer.c:163
-msgid "Could not display file"
-msgstr ""
-
-#: ../gcr/gcr-failure-renderer.c:168
-msgid "Reason"
-msgstr ""
-
-#: ../gcr/gcr-failure-renderer.c:218
+#: gcr/gcr-certificate-request.c:484 gcr/gcr-certificate-request.c:568
 #, c-format
-msgid "Cannot display a file of this type."
-msgstr ""
+msgid "The key cannot be used to sign the request"
+msgstr "Bu açar sorğunu imzalamaq üçün istifadə edilə bilməz"
 
-#: ../gcr/gcr-gnupg-importer.c:93
-#, fuzzy
+#: gcr/gcr-gnupg-importer.c:94
 msgid "GnuPG Keyring"
-msgstr "Şifrə Kisəsinin Qıfılını Aç"
+msgstr "GnuPG açar dəsti"
 
-#: ../gcr/gcr-gnupg-importer.c:95
+#: gcr/gcr-gnupg-importer.c:96
 #, c-format
 msgid "GnuPG Keyring: %s"
-msgstr ""
+msgstr "GnuPG açar dəsti: %s"
 
-#: ../gcr/gcr-gnupg-key.c:234 ../gcr/gcr-gnupg-renderer.c:88
-#: ../gcr/gcr-parser.c:322
-msgid "PGP Key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-key.c:523
-msgctxt "column"
-msgid "Key ID"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-process.c:860
+#: gcr/gcr-gnupg-process.c:867
 #, c-format
 msgid "Gnupg process exited with code: %d"
-msgstr ""
+msgstr "Gnupg prosesi bu kodla sonlandı: %d"
 
-#: ../gcr/gcr-gnupg-process.c:867
+#: gcr/gcr-gnupg-process.c:874
 #, c-format
 msgid "Gnupg process was terminated with signal: %d"
-msgstr ""
+msgstr "Gnupg prosesi bu siqnalla dayandırıldı: %d"
 
-#: ../gcr/gcr-gnupg-process.c:921 ../gcr/gcr-parser.c:2177
-#: ../gcr/gcr-parser.c:2681
+#: gcr/gcr-gnupg-process.c:928 gcr/gcr-parser.c:1790 gcr/gcr-parser.c:2386 gcr/gcr-system-prompt.c:918
 msgid "The operation was cancelled"
-msgstr ""
+msgstr "Əməliyyatdan imtina edildi"
 
-#: ../gcr/gcr-gnupg-renderer.c:204
-msgid "Elgamal"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:217
-msgid "Encrypt"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:219
-msgid "Sign"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:221
-msgid "Certify"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:223
-msgid "Authenticate"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:225 ../gcr/gcr-gnupg-renderer.c:260
-msgid "Disabled"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:256 ../gcr/gcr-gnupg-renderer.c:415
-#: ../gcr/gcr-key-renderer.c:312 ../gcr/gcr-key-renderer.c:317
-msgid "Unknown"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:258
-msgid "Invalid"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:262
-msgid "Revoked"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:264
-msgid "Expired"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:266
-msgid "Undefined trust"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:268
-msgid "Distrusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:270
-msgid "Marginally trusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:272
-msgid "Fully trusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:274
-msgid "Ultimately trusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:288
-msgid "The information in this key has not yet been verified"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:291
-msgid "This key is invalid"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:294
-msgid "This key has been disabled"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:297
-msgid "This key has been revoked"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:300
-msgid "This key has expired"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:305
-msgid "This key is distrusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:308
-msgid "This key is marginally trusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:311
-msgid "This key is fully trusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:314
-msgid "This key is ultimately trusted"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:339 ../gcr/gcr-gnupg-renderer.c:565
-msgid "Key ID"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:347 ../gcr/gcr-gnupg-renderer.c:573
-#: ../gcr/gcr-gnupg-renderer.c:620 ../gcr/gcr-key-renderer.c:313
-msgid "Algorithm"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:362 ../gcr/gcr-gnupg-renderer.c:439
-#: ../gcr/gcr-gnupg-renderer.c:482
-msgid "Created"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:371 ../gcr/gcr-gnupg-renderer.c:448
-#: ../gcr/gcr-gnupg-renderer.c:491
-msgid "Expiry"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:380
-msgid "Capabilities"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:393
-msgid "Owner trust"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:421
-msgid "Name"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:427 ../gcr/gcr-gnupg-renderer.c:709
-msgid "Comment"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:467
-msgid "User Attribute"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:474 ../gcr/gcr-key-renderer.c:320
-msgid "Size"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:509
-msgid "Signature of a binary document"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:511
-msgid "Signature of a canonical text document"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:513
-msgid "Standalone signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:515
-msgid "Generic certification of key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:517
-msgid "Persona certification of key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:519
-msgid "Casual certification of key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:521
-msgid "Positive certification of key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:523
-msgid "Subkey binding signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:525
-msgid "Primary key binding signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:527
-msgid "Signature directly on key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:529
-msgid "Key revocation signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:531
-msgid "Subkey revocation signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:533
-msgid "Certification revocation signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:535
-msgid "Timestamp signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:537
-msgid "Third-party confirmation signature"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:590 ../gcr/gcr-gnupg-renderer.c:598
-msgid "Class"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:592 ../gcr/gcr-gnupg-renderer.c:594
-msgid "Type"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:592
-msgid "Local only"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:594
-msgid "Exportable"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:612
-msgid "Revocation Key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:626 ../gcr/gcr-gnupg-renderer.c:650
-#: ../gcr/gcr-gnupg-renderer.c:652
-msgid "Fingerprint"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:741
-msgid "Public Subkey"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:743
-msgid "Secret Key"
-msgstr ""
-
-#: ../gcr/gcr-gnupg-renderer.c:745
-msgid "Secret Subkey"
-msgstr ""
-
-#: ../gcr/gcr-import-button.c:108
-msgid "Initializing..."
-msgstr ""
-
-#: ../gcr/gcr-import-button.c:116
-msgid "Import is in progress..."
-msgstr ""
-
-#: ../gcr/gcr-import-button.c:123
-#, c-format
-msgid "Imported to: %s"
-msgstr ""
-
-#: ../gcr/gcr-import-button.c:143
-#, c-format
-msgid "Import to: %s"
-msgstr ""
-
-#: ../gcr/gcr-import-button.c:156
-msgid "Cannot import because there are no compatible importers"
-msgstr ""
-
-#: ../gcr/gcr-import-button.c:165
-msgid "No data to import"
-msgstr ""
-
-#: ../gcr/gcr-key-renderer.c:82
-msgid "Key"
-msgstr ""
-
-#: ../gcr/gcr-key-renderer.c:281
-msgid "Private RSA Key"
-msgstr ""
-
-#: ../gcr/gcr-key-renderer.c:283
-msgid "Private DSA Key"
-msgstr ""
-
-#: ../gcr/gcr-key-renderer.c:285 ../gcr/gcr-parser.c:313
+#: gcr/gcr-parser.c:328
 msgid "Private Key"
-msgstr ""
+msgstr "Gizli açar"
 
-#: ../gcr/gcr-key-renderer.c:288 ../gcr/gcr-key-renderer.c:290
-msgid "Public DSA Key"
-msgstr ""
+#: gcr/gcr-parser.c:337
+msgid "PGP Key"
+msgstr "PGP açarı"
 
-#: ../gcr/gcr-key-renderer.c:299
-#, c-format
-msgid "%d bit"
-msgid_plural "%d bits"
-msgstr[0] ""
-msgstr[1] ""
+#: gcr/gcr-parser.c:340
+msgid "Certificate Request"
+msgstr "Sertifikat sorğusu"
 
-#: ../gcr/gcr-key-renderer.c:300
-msgid "Strength"
-msgstr ""
-
-#. Fingerprints
-#: ../gcr/gcr-key-renderer.c:324
-msgid "Fingerprints"
-msgstr ""
-
-#: ../gcr/gcr-key-renderer.c:329
-msgid "SHA1"
-msgstr ""
-
-#: ../gcr/gcr-key-renderer.c:335
-msgid "SHA256"
-msgstr ""
-
-#: ../gcr/gcr-parser.c:2180
+#: gcr/gcr-parser.c:1793
 msgid "Unrecognized or unsupported data."
-msgstr ""
+msgstr "Tanınmayan və ya dəstəklənməyən verilənlər."
 
-#: ../gcr/gcr-parser.c:2183
+#: gcr/gcr-parser.c:1796
 msgid "Could not parse invalid or corrupted data."
-msgstr ""
+msgstr "Etibarsız və ya zədələnmiş verilənləri təhlil etmək mümkün olmadı."
 
-#: ../gcr/gcr-parser.c:2186
+#: gcr/gcr-parser.c:1799
 msgid "The data is locked"
-msgstr ""
+msgstr "Verilənlər kilidlidir"
 
-#: ../gcr/gcr-pkcs11-import-dialog.c:186
-msgid "Automatically chosen"
-msgstr ""
+#: gcr/gcr-prompt.c:220
+msgid "Continue"
+msgstr "Davam et"
 
-#: ../gcr/gcr-pkcs11-import-dialog.c:270
-#: ../gcr/gcr-pkcs11-import-interaction.c:153
-#: ../gcr/gcr-pkcs11-import-interaction.c:171
+#: gcr/gcr-prompt.c:229
+msgid "Cancel"
+msgstr "İmtina et"
+
+#: gcr/gcr-ssh-agent-interaction.c:116
 #, c-format
-msgid "The user cancelled the operation"
-msgstr ""
+msgid "Unlock password for: %s"
+msgstr "%s üçün kilidi açma şifrəsi"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:1
-msgid "<b>Import settings</b>"
-msgstr ""
+#: gcr/gcr-ssh-agent-interaction.c:152
+msgid "Unlock private key"
+msgstr "Gizli açarın kilidini aç"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:2
-msgid "<b>Unlock</b>"
-msgstr ""
+#: gcr/gcr-ssh-agent-interaction.c:153
+msgid "Enter password to unlock the private key"
+msgstr "Gizli açarın kilidini açmaq üçün şifrəni daxil edin"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:3
-msgid "In order to import, please enter the password."
-msgstr ""
+#. TRANSLATORS: The private key is locked
+#: gcr/gcr-ssh-agent-interaction.c:156
+#, c-format
+msgid "An application wants access to the private key “%s”, but it is locked"
+msgstr "Tətbiq “%s” gizli açarına giriş istəyir, ancaq o, kilidlidir"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:4
-msgid "Label"
-msgstr ""
+#: gcr/gcr-ssh-agent-interaction.c:161
+msgid "Automatically unlock this key whenever I’m logged in"
+msgstr "Daxil olduğum müddətdə bu açarın kilidini avtomatik aç"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:5
-msgid "Label:"
-msgstr ""
+#: gcr/gcr-ssh-agent-interaction.c:163
+msgid "Unlock"
+msgstr "Kilidini aç"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:6
-msgid "Password:"
-msgstr ""
+#: gcr/gcr-ssh-agent-interaction.c:166
+msgid "The unlock password was incorrect"
+msgstr "Kilidi açma şifrəsi yanlış idi"
 
-#: ../gcr/gcr-pkcs11-import-dialog.ui.h:7
-msgid "Token:"
-msgstr ""
+#: gcr/gcr-ssh-agent-service.c:270
+msgid "Unnamed"
+msgstr "Adsız"
+
+#: gcr/gcr-ssh-askpass.c:182
+msgid "Enter your OpenSSH passphrase"
+msgstr "OpenSSH parol ifadənizi daxil edin"
+
+#: gcr/gcr-subject-public-key.c:413
+msgid "Unrecognized or unavailable attributes for key"
+msgstr "Açar üçün tanınmayan və ya əlçatan olmayan atributlar"
+
+#: gcr/gcr-subject-public-key.c:499 gcr/gcr-subject-public-key.c:582
+msgid "Couldn’t build public key"
+msgstr "Açıq açarı qurmaq mümkün olmadı"
+
+#: gcr/gcr-system-prompt.c:898
+msgid "Another prompt is already in progress"
+msgstr "Başqa sorğu artıq davam edir"
 
 #. Translators: A pinned certificate is an exception which
 #. trusts a given certificate explicitly for a purpose and
 #. communication with a certain peer.
-#: ../gcr/gcr-trust.c:376
+#: gcr/gcr-trust.c:307
 #, c-format
-msgid "Couldn't find a place to store the pinned certificate"
-msgstr ""
+msgid "Couldn’t find a place to store the pinned certificate"
+msgstr "Bərkidilmiş sertifikatı saxlamaq üçün yer tapmaq mümkün olmadı"
 
-#: ../gcr/gcr-unlock-options-widget.ui.h:1
-msgid "Automatically unlock this keyring whenever I'm logged in"
-msgstr ""
+#: tools/viewer/viewer.c:23
+msgid "GCR Certificate Viewer"
+msgstr "GCR Sertifikat göstəricisi"
 
-#: ../gcr/gcr-unlock-options-widget.ui.h:2
-msgid "Lock this keyring after"
-msgstr ""
-
-#: ../gcr/gcr-unlock-options-widget.ui.h:3
-msgid "Lock this keyring if idle for"
-msgstr ""
-
-#: ../gcr/gcr-unlock-options-widget.ui.h:4
-msgid "Lock this keyring when I log out"
-msgstr ""
-
-#. Translators: The 'minutes' from 'Lock this keyring if idle for x minutes'.
-#: ../gcr/gcr-unlock-options-widget.ui.h:6
-msgid "minutes"
-msgstr ""
-
-#: ../gcr/gcr-unlock-renderer.c:70
-#, c-format
-msgid "Unlock: %s"
-msgstr ""
-
-#: ../gcr/gcr-unlock-renderer.c:72 ../gcr/gcr-unlock-renderer.c:129
-#, fuzzy
-msgid "Unlock"
-msgstr "Şifrə Kisəsinin Qıfılını Aç"
-
-#: ../gcr/gcr-unlock-renderer.c:126
-msgid "Password"
-msgstr ""
-
-#: ../gcr/gcr-unlock-renderer.c:279
-#, c-format
-msgid ""
-"The contents of '%s' are locked. In order to view the contents, enter the "
-"correct password."
-msgstr ""
-
-#: ../gcr/gcr-unlock-renderer.c:282
-msgid ""
-"The contents are locked. In order to view the contents, enter the correct "
-"password."
-msgstr ""
-
-#: ../gcr/gcr-viewer-tool.c:41
-msgid "GCR Certificate and Key Viewer"
-msgstr ""
-
-#: ../gcr/gcr-viewer-tool.c:48
-#, fuzzy
+#: tools/viewer/viewer.c:30
 msgid "Show the application's version"
-msgstr "Proqrama şifrə kisəsinə yetişmə səlahiyyəti verilsin?"
+msgstr "Tətbiqin versiyasını göstər"
 
-#: ../gcr/gcr-viewer-tool.c:50
+#: tools/viewer/viewer.c:32
 msgid "[file...]"
-msgstr ""
-
-#: ../gcr/gcr-viewer-tool.c:104
-msgid "- View certificate and key files"
-msgstr ""
-
-#: ../gcr/gcr-viewer-tool.c:118
-msgid "Certificate Viewer"
-msgstr ""
-
-#: ../gcr/gcr-viewer-widget.c:191
-msgid "The password was incorrect"
-msgstr ""
-
-#: ../gcr/gcr-viewer-window.c:68
-msgid "Imported"
-msgstr ""
-
-#: ../gcr/gcr-viewer-window.c:72
-msgid "Import failed"
-msgstr ""
-
-#: ../gcr/gcr-viewer-window.c:103
-msgid "Import"
-msgstr ""
-
-#: ../gck/gck-uri.c:223
-#, c-format
-msgid "The URI has invalid encoding."
-msgstr ""
-
-#: ../gck/gck-uri.c:227
-msgid "The URI does not have the 'pkcs11' scheme."
-msgstr ""
-
-#: ../gck/gck-uri.c:231
-msgid "The URI has bad syntax."
-msgstr ""
-
-#: ../gck/gck-uri.c:235
-msgid "The URI has a bad version number."
-msgstr ""
+msgstr "[fayl...]"

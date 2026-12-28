@@ -7,22 +7,23 @@
 # Peteris Krisjanis <pecisk@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2011, 2024 Rudolfs <rudolfs.mazurs@gmail.com>
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2013, 2014, 2017, 2018, 2020, 2021, 2022.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gcr/issues/\n"
-"POT-Creation-Date: 2024-02-24 23:25+0000\n"
-"PO-Revision-Date: 2024-03-08 21:20+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-09-01 14:04+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Launchpad-Export-Date: 2009-01-04 12:36+0000\n"
-"X-Generator: Lokalize 23.08.1\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
 
 #: egg/egg-oid.c:40
 msgid "Domain Component"
@@ -58,13 +59,13 @@ msgstr "Dzīves vietas valsts"
 
 #: egg/egg-oid.c:64
 msgid "Common Name"
-msgstr "Vārds"
+msgstr "Vispārīgais nosaukums"
 
 #: egg/egg-oid.c:66
 msgid "Surname"
 msgstr "Uzvārds"
 
-#: egg/egg-oid.c:68 gcr/gcr-certificate.c:1228
+#: egg/egg-oid.c:68 gcr/gcr-certificate.c:1387
 msgid "Serial Number"
 msgstr "Sērijas numurs"
 
@@ -74,7 +75,7 @@ msgstr "Valsts"
 
 #: egg/egg-oid.c:72
 msgid "Locality"
-msgstr "Apgabals"
+msgstr "Apdzīvota vieta"
 
 #: egg/egg-oid.c:74
 msgid "State"
@@ -102,7 +103,7 @@ msgstr "Tālruņa numurs"
 
 #: egg/egg-oid.c:86
 msgid "Given Name"
-msgstr "Dotais vārds"
+msgstr "Vārds"
 
 #: egg/egg-oid.c:88
 msgid "Initials"
@@ -110,7 +111,7 @@ msgstr "Iniciāļi"
 
 #: egg/egg-oid.c:90
 msgid "Generation Qualifier"
-msgstr "Ģenerācijas identifikators"
+msgstr "Paaudzes apzīmētājs"
 
 #: egg/egg-oid.c:92
 msgid "DN Qualifier"
@@ -130,7 +131,8 @@ msgstr "OGRN"
 msgid "SNILS"
 msgstr "SNILS"
 
-#. Translators: Russian: Main state registration number for individual enterpreneurs
+#. Translators: Russian: Main state registration number for individual
+#. enterpreneurs
 #: egg/egg-oid.c:104
 msgid "OGRNIP"
 msgstr "OGRNIP"
@@ -194,7 +196,7 @@ msgstr "SHA1 ar DSA"
 
 #: egg/egg-oid.c:125
 msgid "Elliptic Curve"
-msgstr "Eliptisko līkņu"
+msgstr "Eliptiskā līkne"
 
 #: egg/egg-oid.c:126
 msgid "SHA1 with ECDSA"
@@ -264,7 +266,7 @@ msgstr "Laika apzīmogošana"
 #. Extended certificate attributes
 #: egg/egg-oid.c:147
 msgid "Certificate Authority Information Access"
-msgstr "Sertifikāta institūcijas informācijas piekļuve"
+msgstr "Piekļuve sertificēšanas iestādes informācijai"
 
 #: egg/egg-oid.c:148
 msgid "Subject directory attributes certificate extension"
@@ -328,7 +330,7 @@ msgstr "Nosaukuma ierobežojumi"
 
 #: egg/egg-oid.c:163
 msgid "Certificate Revocation List distribution points"
-msgstr "Sertifikāta atsaukšanas saraksta izplatīšanas punkts"
+msgstr "Sertifikātu atsaukšanas saraksta izplatīšanas punkti"
 
 #: egg/egg-oid.c:164
 msgid "Certificate policies"
@@ -344,7 +346,29 @@ msgstr "Politiku ierobežojumi"
 
 #: egg/egg-oid.c:167
 msgid "Authority key identifier"
-msgstr "Institūcijas atslēgas identifikators"
+msgstr "Iestādes atslēgas identifikators"
+
+#: egg/egg-oid.c:168 gcr/gcr-certificate.c:1015
+msgid "Extended Key Usage"
+msgstr "Paplašinātais atslēgas lietojums"
+
+#. Certificate Policies
+#: egg/egg-oid.c:171
+msgid "Extended Validation"
+msgstr "Paplašinātā validācija"
+
+#: egg/egg-oid.c:172
+msgid "Certification Practices Statement"
+msgstr "Sertifikācijas prakses paziņojums"
+
+#. Authority Information Access (AIA) methods
+#: egg/egg-oid.c:175
+msgid "Online Certificate Status Protocol (OCSP)"
+msgstr "Tiešsaistes sertifikātu statusa protokols (OCSP)"
+
+#: egg/egg-oid.c:176
+msgid "Certification Authority Issuer"
+msgstr "Sertificēšanas iestādes izdevējs"
 
 #: gck/gck-module.c:271
 #, c-format
@@ -368,7 +392,7 @@ msgstr "Šai URI ir nederīgs kodējums."
 
 #: gck/gck-uri.c:171
 msgid "The URI does not have the “pkcs11” scheme."
-msgstr "URI neatbilst “pkcs11” shēmai."
+msgstr "URI neatbilst „pkcs11” shēmai."
 
 #: gck/gck-uri.c:175
 msgid "The URI has bad syntax."
@@ -383,242 +407,274 @@ msgstr "Šai URI ir slikts versijas numurs."
 msgid "The stream was closed"
 msgstr "Straume tika aizvērta"
 
-#: gcr/gcr-certificate.c:882
-msgid "Key Algorithm"
-msgstr "Atslēgas algoritms"
-
-#: gcr/gcr-certificate.c:888
-msgid "Key Parameters"
-msgstr "Atslēgas parametri"
-
-#: gcr/gcr-certificate.c:895
-msgid "Key Size"
-msgstr "Atslēgas izmērs"
-
-#: gcr/gcr-certificate.c:905
-msgid "Key SHA1 Fingerprint"
-msgstr "Atslēgas SHA1 nospiedums"
-
-#: gcr/gcr-certificate.c:909 gcr/gcr-parser.c:343
-msgid "Public Key"
-msgstr "Publiskā atslēga"
-
-#: gcr/gcr-certificate.c:923
-msgid "Basic Constraints"
-msgstr "Pamata ierobežojumi"
-
-#: gcr/gcr-certificate.c:924
-msgid "Certificate Authority"
-msgstr "Sertifikāta institūcija"
-
-#: gcr/gcr-certificate.c:924 gcr/gcr-certificate.c:1100
-msgid "Yes"
-msgstr "Jā"
-
-#: gcr/gcr-certificate.c:924 gcr/gcr-certificate.c:1100
-msgid "No"
-msgstr "Nē"
-
-#: gcr/gcr-certificate.c:927
-msgid "Unlimited"
-msgstr "Neierobežots"
-
-#: gcr/gcr-certificate.c:931
-msgid "Max Path Length"
-msgstr "Maksimālais ceļa garums"
-
-#: gcr/gcr-certificate.c:955
-msgid "Extended Key Usage"
-msgstr "Paplašināta atslēgas izmantošana"
-
-#: gcr/gcr-certificate.c:956
-msgid "Allowed Purposes"
-msgstr "Atļautie mērķi"
-
-#: gcr/gcr-certificate.c:973
-msgid "Subject Key Identifier"
-msgstr "Subjekta atslēgas identifikators"
-
-#: gcr/gcr-certificate.c:976
-msgid "Key Identifier"
-msgstr "Atslēgas identifikators"
-
-#: gcr/gcr-certificate.c:985
+#: gcr/gcr-certificate-extension-key-usage.c:64
 msgid "Digital signature"
 msgstr "Ciparparaksts"
 
-#: gcr/gcr-certificate.c:986
+#: gcr/gcr-certificate-extension-key-usage.c:65
 msgid "Non repudiation"
-msgstr "Pretizvairīšanās"
+msgstr "Neatsakāmība"
 
-#: gcr/gcr-certificate.c:987
+#: gcr/gcr-certificate-extension-key-usage.c:66
 msgid "Key encipherment"
 msgstr "Atslēgas šifrējums"
 
-#: gcr/gcr-certificate.c:988
+#: gcr/gcr-certificate-extension-key-usage.c:67
 msgid "Data encipherment"
 msgstr "Datu šifrējums"
 
-#: gcr/gcr-certificate.c:989
+#: gcr/gcr-certificate-extension-key-usage.c:68
 msgid "Key agreement"
-msgstr "Atslēgas vienošanās"
+msgstr "Atslēgu saskaņošana"
 
-#: gcr/gcr-certificate.c:990
+#: gcr/gcr-certificate-extension-key-usage.c:69
 msgid "Certificate signature"
 msgstr "Sertifikāta paraksts"
 
-#: gcr/gcr-certificate.c:991
+#: gcr/gcr-certificate-extension-key-usage.c:70
 msgid "Revocation list signature"
 msgstr "Atsaukumu saraksta paraksts"
 
-#: gcr/gcr-certificate.c:992
+#: gcr/gcr-certificate-extension-key-usage.c:71
 msgid "Encipher only"
-msgstr "Tikai iešifrētājs"
+msgstr "Tikai šifrēšana"
 
-#: gcr/gcr-certificate.c:993
+#: gcr/gcr-certificate-extension-key-usage.c:72
 msgid "Decipher only"
-msgstr "Tikai atšifrētājs"
+msgstr "Tikai atšifrēšana"
 
-#: gcr/gcr-certificate.c:1014
+#: gcr/gcr-certificate-extensions-common.c:136
+msgid "Other Name"
+msgstr "Cits nosaukums"
+
+#: gcr/gcr-certificate-extensions-common.c:152
+msgid "XMPP Addr"
+msgstr "XMPP adrese"
+
+#: gcr/gcr-certificate-extensions-common.c:156
+msgid "DNS SRV"
+msgstr "DNS SRV"
+
+#: gcr/gcr-certificate-extensions-common.c:173
+msgid "Email"
+msgstr "E-pasta adrese"
+
+#: gcr/gcr-certificate-extensions-common.c:185
+msgid "DNS"
+msgstr "DNS"
+
+#: gcr/gcr-certificate-extensions-common.c:197
+msgid "X400 Address"
+msgstr "X400 adrese"
+
+#: gcr/gcr-certificate-extensions-common.c:208
+msgid "Directory Name"
+msgstr "Direktorijas nosaukums"
+
+#: gcr/gcr-certificate-extensions-common.c:220
+msgid "EDI Party Name"
+msgstr "EDI puses nosaukums"
+
+#: gcr/gcr-certificate-extensions-common.c:231
+msgid "URI"
+msgstr "URI"
+
+#: gcr/gcr-certificate-extensions-common.c:243
+msgid "IP Address"
+msgstr "IP adrese"
+
+#: gcr/gcr-certificate-extensions-common.c:255
+msgid "Registered ID"
+msgstr "Reģistrēts ID"
+
+#: gcr/gcr-certificate.c:956
+msgid "Key Algorithm"
+msgstr "Atslēgas algoritms"
+
+#: gcr/gcr-certificate.c:962
+msgid "Key Parameters"
+msgstr "Atslēgas parametri"
+
+#: gcr/gcr-certificate.c:969
+msgid "Key Size"
+msgstr "Atslēgas izmērs"
+
+#: gcr/gcr-certificate.c:979
+msgid "Key SHA1 Fingerprint"
+msgstr "Atslēgas SHA1 nospiedums"
+
+#: gcr/gcr-certificate.c:983 gcr/gcr-parser.c:334
+msgid "Public Key"
+msgstr "Publiskā atslēga"
+
+#: gcr/gcr-certificate.c:994
+msgid "Basic Constraints"
+msgstr "Pamata ierobežojumi"
+
+#: gcr/gcr-certificate.c:996
+msgid "Certificate Authority"
+msgstr "Sertificēšanas iestāde"
+
+#: gcr/gcr-certificate.c:996 gcr/gcr-certificate.c:1258
+msgid "Yes"
+msgstr "Jā"
+
+#: gcr/gcr-certificate.c:996 gcr/gcr-certificate.c:1258
+msgid "No"
+msgstr "Nē"
+
+#: gcr/gcr-certificate.c:1000
+msgid "Unlimited"
+msgstr "Neierobežots"
+
+#: gcr/gcr-certificate.c:1004
+msgid "Max Path Length"
+msgstr "Maksimālais ceļa garums"
+
+#: gcr/gcr-certificate.c:1018
+msgid "Allowed Purposes"
+msgstr "Atļautie mērķi"
+
+#: gcr/gcr-certificate.c:1032
+msgid "Subject Key Identifier"
+msgstr "Subjekta atslēgas identifikators"
+
+#: gcr/gcr-certificate.c:1036 gcr/gcr-certificate.c:1054
+msgid "Key Identifier"
+msgstr "Atslēgas identifikators"
+
+#: gcr/gcr-certificate.c:1065
 msgid "Key Usage"
 msgstr "Atslēgas lietojums"
 
-#: gcr/gcr-certificate.c:1015
+#: gcr/gcr-certificate.c:1067
 msgid "Usages"
 msgstr "Lietojumi"
 
-#: gcr/gcr-certificate.c:1033
+#: gcr/gcr-certificate.c:1078
 msgid "Subject Alternative Names"
 msgstr "Subjekta alternatīvie nosaukumi"
 
-#: gcr/gcr-certificate.c:1055
+#: gcr/gcr-certificate.c:1107
+msgid "Certificate Policies"
+msgstr "Sertifikātu politikas"
+
+#: gcr/gcr-certificate.c:1116
+msgid "Policy"
+msgstr "Politika"
+
+#: gcr/gcr-certificate.c:1140
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+#: gcr/gcr-certificate.c:1143
+msgid "Access Method"
+msgstr "Piekļuves metode"
+
+#: gcr/gcr-certificate.c:1158
+msgid "CRL Distribution Points"
+msgstr "CRL izplatīšanas punkti"
+
+#: gcr/gcr-certificate.c:1174
+msgid "Distribution Point"
+msgstr "Izplatīšanas punkts"
+
+#: gcr/gcr-certificate.c:1181
+msgid "Distribution Point CN"
+msgstr "Izplatīšanas punkta CN"
+
+#: gcr/gcr-certificate.c:1184
+msgid "Distribution Point OU"
+msgstr "Izplatīšanas punkta OU"
+
+#: gcr/gcr-certificate.c:1187
+msgid "Distribution Point U"
+msgstr "Izplatīšanas punkta U"
+
+#: gcr/gcr-certificate.c:1204
 msgid "Extension"
 msgstr "Paplašinājums"
 
-#: gcr/gcr-certificate.c:1059
+#: gcr/gcr-certificate.c:1208
 msgid "Identifier"
 msgstr "Identifikators"
 
-#: gcr/gcr-certificate.c:1060
+#: gcr/gcr-certificate.c:1209
 msgid "Value"
 msgstr "Vērtība"
 
-#: gcr/gcr-certificate.c:1100
+#: gcr/gcr-certificate.c:1258
 msgid "Critical"
 msgstr "Kritisks"
 
-#: gcr/gcr-certificate.c:1176 gcr/gcr-certificate.c:1407 gcr/gcr-parser.c:340
+#: gcr/gcr-certificate.c:1334 gcr/gcr-certificate.c:1615 gcr/gcr-parser.c:331
 msgid "Certificate"
 msgstr "Sertifikāts"
 
-#: gcr/gcr-certificate.c:1183 gcr/gcr-certificate.c:1188
+#: gcr/gcr-certificate.c:1341 gcr/gcr-certificate.c:1346
 msgid "Unknown"
 msgstr "Nezināms"
 
-#: gcr/gcr-certificate.c:1184
+#: gcr/gcr-certificate.c:1342
 msgid "Identity"
 msgstr "Identitāte"
 
-#: gcr/gcr-certificate.c:1189
+#: gcr/gcr-certificate.c:1347
 msgid "Verified by"
 msgstr "Pārbaudīja"
 
-#: gcr/gcr-certificate.c:1195
+#: gcr/gcr-certificate.c:1353
 msgid "Expires"
 msgstr "Derīguma termiņš"
 
 #. The subject
-#: gcr/gcr-certificate.c:1203
+#: gcr/gcr-certificate.c:1361
 msgid "Subject Name"
 msgstr "Subjekta nosaukums"
 
 #. The Issuer
-#: gcr/gcr-certificate.c:1209
+#: gcr/gcr-certificate.c:1367
 msgid "Issuer Name"
-msgstr "Izsniedzēja nosaukums"
+msgstr "Izdevēja nosaukums"
 
 #. The Issued Parameters
-#: gcr/gcr-certificate.c:1215
+#: gcr/gcr-certificate.c:1373
 msgid "Issued Certificate"
 msgstr "Izsniegtais sertifikāts"
 
-#: gcr/gcr-certificate.c:1221
+#: gcr/gcr-certificate.c:1380
 msgid "Version"
 msgstr "Versija"
 
-#: gcr/gcr-certificate.c:1235
+#: gcr/gcr-certificate.c:1394
 msgid "Not Valid Before"
 msgstr "Nav derīgs pirms"
 
-#: gcr/gcr-certificate.c:1244
+#: gcr/gcr-certificate.c:1403
 msgid "Not Valid After"
 msgstr "Nav derīgs pēc"
 
-#: gcr/gcr-certificate.c:1253
+#: gcr/gcr-certificate.c:1412
 msgid "Certificate Fingerprints"
 msgstr "Sertifikāta nospiedumi"
 
 #. Public Key Info
-#: gcr/gcr-certificate.c:1263
+#: gcr/gcr-certificate.c:1422
 msgid "Public Key Info"
 msgstr "Informācija par publisko atslēgu"
 
 #. Signature
-#: gcr/gcr-certificate.c:1280 gcr/gcr-certificate.c:1291
+#: gcr/gcr-certificate.c:1441 gcr/gcr-certificate.c:1452
 msgid "Signature"
 msgstr "Paraksts"
 
-#: gcr/gcr-certificate.c:1283
+#: gcr/gcr-certificate.c:1444
 msgid "Signature Algorithm"
 msgstr "Paraksta algoritms"
 
-#: gcr/gcr-certificate.c:1287
+#: gcr/gcr-certificate.c:1448
 msgid "Signature Parameters"
 msgstr "Paraksta parametri"
-
-#: gcr/gcr-certificate-extensions.c:190
-msgid "Other Name"
-msgstr "Cits nosaukums"
-
-#: gcr/gcr-certificate-extensions.c:200
-msgid "XMPP Addr"
-msgstr "XMPP adrese"
-
-#: gcr/gcr-certificate-extensions.c:204
-msgid "DNS SRV"
-msgstr "DNS SRV"
-
-#: gcr/gcr-certificate-extensions.c:216
-msgid "Email"
-msgstr "E-pasta adrese"
-
-#: gcr/gcr-certificate-extensions.c:224
-msgid "DNS"
-msgstr "DNS"
-
-#: gcr/gcr-certificate-extensions.c:232
-msgid "X400 Address"
-msgstr "X400 adrese"
-
-#: gcr/gcr-certificate-extensions.c:239
-msgid "Directory Name"
-msgstr "Direktorija nosaukums"
-
-#: gcr/gcr-certificate-extensions.c:247
-msgid "EDI Party Name"
-msgstr "EDI paritātes nosaukums"
-
-#: gcr/gcr-certificate-extensions.c:254
-msgid "URI"
-msgstr "URI"
-
-#: gcr/gcr-certificate-extensions.c:262
-msgid "IP Address"
-msgstr "IP adrese"
-
-#: gcr/gcr-certificate-extensions.c:270
-msgid "Registered ID"
-msgstr "Reģistrēts ID"
 
 #: gcr/gcr-certificate-request.c:397
 #, c-format
@@ -642,41 +698,41 @@ msgstr "GnuPG atslēgu saišķis — %s"
 #: gcr/gcr-gnupg-process.c:867
 #, c-format
 msgid "Gnupg process exited with code: %d"
-msgstr "Gnupg process izgāja ar kodu: %d"
+msgstr "Gnupg process beidza darbu ar kodu: %d"
 
 #: gcr/gcr-gnupg-process.c:874
 #, c-format
 msgid "Gnupg process was terminated with signal: %d"
 msgstr "Gnupg process tika pārtraukts ar signālu: %d"
 
-#: gcr/gcr-gnupg-process.c:928 gcr/gcr-parser.c:2592 gcr/gcr-parser.c:3188
-#: gcr/gcr-system-prompt.c:916
+#: gcr/gcr-gnupg-process.c:928 gcr/gcr-parser.c:1790 gcr/gcr-parser.c:2386
+#: gcr/gcr-system-prompt.c:918
 msgid "The operation was cancelled"
 msgstr "Darbība tika atcelta"
 
-#: gcr/gcr-parser.c:337
+#: gcr/gcr-parser.c:328
 msgid "Private Key"
 msgstr "Privātā atslēga"
 
-#: gcr/gcr-parser.c:346
+#: gcr/gcr-parser.c:337
 msgid "PGP Key"
 msgstr "PGP atslēga"
 
-#: gcr/gcr-parser.c:349
+#: gcr/gcr-parser.c:340
 msgid "Certificate Request"
 msgstr "Sertifikāta pieprasījums"
 
-#: gcr/gcr-parser.c:2595
+#: gcr/gcr-parser.c:1793
 msgid "Unrecognized or unsupported data."
 msgstr "Neatpazīti vai neatbalstīti dati."
 
-#: gcr/gcr-parser.c:2598
+#: gcr/gcr-parser.c:1796
 msgid "Could not parse invalid or corrupted data."
 msgstr "Neizdevās parsēt nederīgus vai bojātus datus."
 
-#: gcr/gcr-parser.c:2601
+#: gcr/gcr-parser.c:1799
 msgid "The data is locked"
-msgstr "Dati ir noslēgti"
+msgstr "Dati ir aizslēgti"
 
 #: gcr/gcr-prompt.c:220
 msgid "Continue"
@@ -693,21 +749,21 @@ msgstr "Atslēgšanas parole: %s"
 
 #: gcr/gcr-ssh-agent-interaction.c:152
 msgid "Unlock private key"
-msgstr "Atbloķēt privāto atslēgu"
+msgstr "Atslēgt privāto atslēgu"
 
 #: gcr/gcr-ssh-agent-interaction.c:153
 msgid "Enter password to unlock the private key"
-msgstr "Ievadiet paroli, lai atbloķētu privāto atslēgu"
+msgstr "Ievadiet paroli, lai atslēgtu privāto atslēgu"
 
 #. TRANSLATORS: The private key is locked
 #: gcr/gcr-ssh-agent-interaction.c:156
 #, c-format
 msgid "An application wants access to the private key “%s”, but it is locked"
-msgstr "Lietotne vēlas piekļūt privātai atslēgai “%s”, taču tā ir bloķēta"
+msgstr "Lietotne vēlas piekļūt privātajai atslēgai „%s”, taču tā ir aizslēgta"
 
 #: gcr/gcr-ssh-agent-interaction.c:161
 msgid "Automatically unlock this key whenever I’m logged in"
-msgstr "Automātiski atbloķētu šo atslēgu, kad ierakstos sistēmā"
+msgstr "Automātiski atslēgt šo atslēgu pēc pierakstīšanās"
 
 #: gcr/gcr-ssh-agent-interaction.c:163
 msgid "Unlock"
@@ -715,7 +771,7 @@ msgstr "Atslēgt"
 
 #: gcr/gcr-ssh-agent-interaction.c:166
 msgid "The unlock password was incorrect"
-msgstr "Atbloķēšanas parole nebija pareiza"
+msgstr "Atslēgšanas parole nebija pareiza"
 
 #: gcr/gcr-ssh-agent-service.c:270
 msgid "Unnamed"
@@ -725,15 +781,15 @@ msgstr "Nenosaukts"
 msgid "Enter your OpenSSH passphrase"
 msgstr "Ievadiet savu OpenSSH paroli"
 
-#: gcr/gcr-subject-public-key.c:407
+#: gcr/gcr-subject-public-key.c:413
 msgid "Unrecognized or unavailable attributes for key"
 msgstr "Neatpazīti vai nepieejami atslēgas atribūti"
 
-#: gcr/gcr-subject-public-key.c:493 gcr/gcr-subject-public-key.c:576
+#: gcr/gcr-subject-public-key.c:499 gcr/gcr-subject-public-key.c:582
 msgid "Couldn’t build public key"
 msgstr "Nevarēja izveidot publisko atslēgu"
 
-#: gcr/gcr-system-prompt.c:896
+#: gcr/gcr-system-prompt.c:898
 msgid "Another prompt is already in progress"
 msgstr "Jau darbojas cita uzvedne"
 
@@ -743,7 +799,7 @@ msgstr "Jau darbojas cita uzvedne"
 #: gcr/gcr-trust.c:307
 #, c-format
 msgid "Couldn’t find a place to store the pinned certificate"
-msgstr "Nevarēja atrast vietu, kur glabāt sertifikātu"
+msgstr "Nevarēja atrast vietu, kur glabāt piesprausto sertifikātu"
 
 #: tools/viewer/viewer.c:23
 msgid "GCR Certificate Viewer"
@@ -756,399 +812,3 @@ msgstr "Rādīt lietotnes versiju"
 #: tools/viewer/viewer.c:32
 msgid "[file...]"
 msgstr "[datne...]"
-
-#~ msgctxt "column"
-#~ msgid "Name"
-#~ msgstr "Nosaukums"
-
-#~ msgctxt "column"
-#~ msgid "Issued By"
-#~ msgstr "Izdevējs"
-
-#~ msgctxt "column"
-#~ msgid "Expires"
-#~ msgstr "Derīguma termiņš"
-
-#~ msgctxt "column"
-#~ msgid "Key ID"
-#~ msgstr "Atslēgas ID"
-
-#~ msgid "Couldn’t export the certificate."
-#~ msgstr "Neizdevās eksportēt sertifikātu."
-
-#~ msgid "Export Certificate…"
-#~ msgstr "Eksportēt sertifikātu…"
-
-#~ msgid "Certificate request"
-#~ msgstr "Sertifikāta pieprasījums"
-
-#~ msgid "Attribute"
-#~ msgstr "Atribūts"
-
-#~ msgid "Type"
-#~ msgstr "Tips"
-
-#~ msgid "Challenge"
-#~ msgstr "Izaicinājums"
-
-#~ msgid "_Details"
-#~ msgstr "_Sīkāka informācija"
-
-#, c-format
-#~ msgid "Could not display “%s”"
-#~ msgstr "Neizdevās attēlot “%s”"
-
-#~ msgid "Could not display file"
-#~ msgstr "Neizdevās attēlot datni"
-
-#, c-format
-#~ msgid "Cannot display a file of this type."
-#~ msgstr "Nevar parādīt šāda tipa datni."
-
-#~ msgid "Elgamal"
-#~ msgstr "Elgamal"
-
-#~ msgid "Encrypt"
-#~ msgstr "Šifrēt"
-
-#~ msgid "Sign"
-#~ msgstr "Parakstīt"
-
-#~ msgid "Certify"
-#~ msgstr "Sertificēt"
-
-#~ msgid "Authenticate"
-#~ msgstr "Autentificēt"
-
-#~ msgctxt "capability"
-#~ msgid "Disabled"
-#~ msgstr "Deaktivēts"
-
-#~ msgctxt "ownertrust"
-#~ msgid "Disabled"
-#~ msgstr "Deaktivēts"
-
-#~ msgid "Revoked"
-#~ msgstr "Atsaukta"
-
-#~ msgid "Expired"
-#~ msgstr "Beidzies derīguma termiņš"
-
-#~ msgid "Undefined trust"
-#~ msgstr "Nedefinēta uzticēšanās"
-
-#~ msgid "Distrusted"
-#~ msgstr "Neuzticama"
-
-#~ msgid "Marginally trusted"
-#~ msgstr "Nedaudz uzticama"
-
-#~ msgid "Fully trusted"
-#~ msgstr "Pilnībā uzticama"
-
-#~ msgid "Ultimately trusted"
-#~ msgstr "Absolūti uzticama"
-
-#~ msgid "The information in this key has not yet been verified"
-#~ msgstr "Šīs atslēgas informācija vēl nav pārbaudīta"
-
-#~ msgid "This key is invalid"
-#~ msgstr "Atslēga nav derīga"
-
-#~ msgid "This key has been disabled"
-#~ msgstr "Atslēga tika deaktivēta"
-
-#~ msgid "This key has been revoked"
-#~ msgstr "Šī atslēga tika atsaukta"
-
-#~ msgid "This key has expired"
-#~ msgstr "Atslēgai beidzās derīguma termiņš"
-
-#~ msgid "This key is distrusted"
-#~ msgstr "Atslēga nav uzticama"
-
-#~ msgid "This key is marginally trusted"
-#~ msgstr "Atslēga ir nedaudz uzticama"
-
-#~ msgid "This key is fully trusted"
-#~ msgstr "Atslēga ir pilnībā uzticama"
-
-#~ msgid "This key is ultimately trusted"
-#~ msgstr "Atslēga ir absolūti uzticama"
-
-#~ msgid "Key ID"
-#~ msgstr "Atslēgas ID"
-
-#~ msgid "Algorithm"
-#~ msgstr "Algoritms"
-
-#~ msgid "Created"
-#~ msgstr "Izveidota"
-
-#~ msgid "Expiry"
-#~ msgstr "Derīga līdz"
-
-#~ msgid "Capabilities"
-#~ msgstr "Iespējas"
-
-#~ msgid "Owner trust"
-#~ msgstr "Īpašnieka uzticamība"
-
-#~ msgid "Name"
-#~ msgstr "Nosaukums"
-
-#~ msgid "Comment"
-#~ msgstr "Komentārs"
-
-#~ msgid "User Attribute"
-#~ msgstr "Lietotāja atribūts"
-
-#~ msgid "Size"
-#~ msgstr "Izmērs"
-
-#~ msgid "Signature of a binary document"
-#~ msgstr "Bināra dokumenta paraksts"
-
-#~ msgid "Signature of a canonical text document"
-#~ msgstr "Kanoniska teksta dokumenta paraksts"
-
-#~ msgid "Standalone signature"
-#~ msgstr "Savrups ciparparaksts"
-
-#~ msgid "Generic certification of key"
-#~ msgstr "Vispārīgs atslēgas sertifikāts"
-
-#~ msgid "Persona certification of key"
-#~ msgstr "Personas atslēgas sertifikāts"
-
-#~ msgid "Casual certification of key"
-#~ msgstr "Ikdienišķs atslēgas sertifikāts"
-
-#~ msgid "Positive certification of key"
-#~ msgstr "Pozitīvs atslēgas sertifikāts"
-
-#~ msgid "Subkey binding signature"
-#~ msgstr "Apakšatslēgas sasaistes paraksts"
-
-#~ msgid "Primary key binding signature"
-#~ msgstr "Primārās atslēgas sasaistes paraksts"
-
-#~ msgid "Signature directly on key"
-#~ msgstr "Paraksts tieši uz atslēgas"
-
-#~ msgid "Key revocation signature"
-#~ msgstr "Atslēgas atsaukšanas paraksts"
-
-#~ msgid "Subkey revocation signature"
-#~ msgstr "Apakšatslēgas atsaukšanas paraksts"
-
-#~ msgid "Timestamp signature"
-#~ msgstr "Laika spiedoga paraksts"
-
-#~ msgid "Third-party confirmation signature"
-#~ msgstr "Trešās puses apstiprinājuma paraksts"
-
-#~ msgid "Class"
-#~ msgstr "Klase"
-
-#~ msgid "Local only"
-#~ msgstr "Tikai lokālos"
-
-#~ msgid "Exportable"
-#~ msgstr "Eksportējams"
-
-#~ msgid "Revocation Key"
-#~ msgstr "Atsaukšanas atslēga"
-
-#~ msgid "Fingerprint"
-#~ msgstr "Nospiedums"
-
-#~ msgid "Public Subkey"
-#~ msgstr "Publiskā apakšatslēga"
-
-#~ msgid "Secret Key"
-#~ msgstr "Slepenā atslēga"
-
-#~ msgid "Secret Subkey"
-#~ msgstr "Slepenā apakšatslēga"
-
-#~ msgid "Initializing…"
-#~ msgstr "Inicializē…"
-
-#~ msgid "Import is in progress…"
-#~ msgstr "Notiek importēšana…"
-
-#, c-format
-#~ msgid "Imported to: %s"
-#~ msgstr "Importēts uz — %s"
-
-#, c-format
-#~ msgid "Import to: %s"
-#~ msgstr "Importēt uz — %s"
-
-#~ msgid "Cannot import because there are no compatible importers"
-#~ msgstr "Nevar importēt, jo nav savietojamu importētāju"
-
-#~ msgid "No data to import"
-#~ msgstr "Nav datu, ko importēt"
-
-#~ msgid "Key"
-#~ msgstr "Atslēga"
-
-#~ msgid "Private RSA Key"
-#~ msgstr "Privātā RSA atslēga"
-
-#~ msgid "Private DSA Key"
-#~ msgstr "Privātā DSA atslēga"
-
-#~ msgid "Private Elliptic Curve Key"
-#~ msgstr "Privātā eliptisko līkņu atslēga"
-
-#~ msgid "Public DSA Key"
-#~ msgstr "Publiskā DSA atslēga"
-
-#~ msgid "Public Elliptic Curve Key"
-#~ msgstr "Publiskā eliptisko līkņu atslēga"
-
-#, c-format
-#~ msgid "%u bit"
-#~ msgid_plural "%u bits"
-#~ msgstr[0] "%u bits"
-#~ msgstr[1] "%u biti"
-#~ msgstr[2] "%u bitu"
-
-#~ msgid "Strength"
-#~ msgstr "Stiprums"
-
-#~ msgid "Fingerprints"
-#~ msgstr "Nospiedumi"
-
-#~ msgid "SHA1"
-#~ msgstr "SHA1"
-
-#~ msgid "SHA256"
-#~ msgstr "SHA256"
-
-#~ msgid "_Cancel"
-#~ msgstr "At_celt"
-
-#~ msgid "_OK"
-#~ msgstr "_Labi"
-
-#~ msgid "Automatically chosen"
-#~ msgstr "Automātiski izvēlēti"
-
-#, c-format
-#~ msgid "The user cancelled the operation"
-#~ msgstr "Lietotājs atcēla darbību"
-
-#~ msgid "In order to import, please enter the password."
-#~ msgstr "Lai importētu, ievadiet paroli."
-
-#~ msgid "Password:"
-#~ msgstr "Parole:"
-
-#~ msgid "Token:"
-#~ msgstr "Marķieris:"
-
-#~ msgid "Label:"
-#~ msgstr "Etiķete:"
-
-#~ msgid "Import settings"
-#~ msgstr "Importēt iestatījumus"
-
-#~ msgid "Confirm:"
-#~ msgstr "Apstiprināt:"
-
-#~ msgid "Passwords do not match."
-#~ msgstr "Paroles nesakrīt."
-
-#~ msgid "Password cannot be blank"
-#~ msgstr "Parole nevar būt tukša"
-
-#~ msgid "Access Prompt"
-#~ msgstr "Piekļuves uzvedne"
-
-#~ msgid "Unlock access to passwords and other secrets"
-#~ msgstr "Atbloķēt pieeju pie parolēm un citiem noslēpumiem"
-
-#~ msgid "A file already exists with this name."
-#~ msgstr "Datne ar tādu nosaukumu jau eksistē."
-
-#~ msgid "Do you want to replace it with a new file?"
-#~ msgstr "Vai vēlaties aizstāt to ar jaunu datni?"
-
-#~ msgid "_Replace"
-#~ msgstr "_Aizvietot"
-
-#, c-format
-#~ msgid "The operation was cancelled."
-#~ msgstr "Darbība tika atcelta."
-
-#~ msgid "Export certificate"
-#~ msgstr "Eksportēt sertifikātu"
-
-#~ msgid "_Save"
-#~ msgstr "_Saglabāt"
-
-#~ msgid "PEM files"
-#~ msgstr "PEM datnes"
-
-#~ msgid "Automatically unlock this keyring whenever I’m logged in"
-#~ msgstr "Automātiski atbloķēt šo saišķi tad, kad es ierakstos"
-
-#~ msgid "Lock this keyring when I log out"
-#~ msgstr "Bloķēt šo saišķi, kad es izrakstos"
-
-#~ msgid "Lock this keyring after"
-#~ msgstr "Bloķēt šo saišķi pēc"
-
-#~ msgid "Lock this keyring if idle for"
-#~ msgstr "Bloķēt šo saišķi, ja nekas nenotiek"
-
-#~ msgid "minutes"
-#~ msgstr "minūtes"
-
-#, c-format
-#~ msgid "Unlock: %s"
-#~ msgstr "Atbloķēt — %s"
-
-#~ msgid "Password"
-#~ msgstr "Parole"
-
-#, c-format
-#~ msgid ""
-#~ "The contents of “%s” are locked. In order to view the contents, enter the "
-#~ "correct password."
-#~ msgstr ""
-#~ "“%s” saturs ir bloķēts. Lai skatītu saturu, ievadiet pareizu paroli."
-
-#~ msgid ""
-#~ "The contents are locked. In order to view the contents, enter the correct "
-#~ "password."
-#~ msgstr "Saturs ir bloķēts. Lai skatītu saturu, ievadiet pareizu paroli."
-
-#~ msgid "View file"
-#~ msgstr "Skatīt datni"
-
-#~ msgid "GCR Certificate and Key Viewer"
-#~ msgstr "GCR sertifikātu un atslēgu skatītājs"
-
-#~ msgid "- View certificate and key files"
-#~ msgstr "- Skatīt sertifikātu un atslēgu datnes"
-
-#~ msgid "The password was incorrect"
-#~ msgstr "Parole nebija pareiza"
-
-#~ msgid "Imported"
-#~ msgstr "Importēts"
-
-#~ msgid "Import failed"
-#~ msgstr "Importēšana neizdevās"
-
-#~ msgid "Import"
-#~ msgstr "Importēt"
-
-#~ msgid "_Close"
-#~ msgstr "_Aizvērt"
-
